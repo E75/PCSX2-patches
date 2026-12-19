@@ -20,7 +20,7 @@ The patch has one section, **Menu by E75 - all options**; every option lives in 
 |---|---|
 | CAR + SPAWN NOW | Pick a car (102 known to work) and place it in front of you. The menu stays open as a loading screen until the car stands there. |
 | PED + CHANGE PED | Re-skin the player as one of 110 cast models (ORIGINAL = back). A respawn or level load restores the original. In a busy scene a big model can show LOAD FAILED; try again in a quieter spot. |
-| EXTRA FEATURES | Master switch. OFF = the original game (all rows below off/native and locked); ON brings your choices back. |
+| MOD OPTIONS | Master switch. OFF = the original game (all rows below off/native and locked); ON brings your choices back. |
 | DRIVING | REALISTIC: player car slides less, grip returns faster, steering is quicker, stronger brakes and pull-away. |
 | UNIQUE TRAFFIC | Rare, unused, service and police cars (and prototype cars) join the traffic so you can steal one. |
 | GOD MODE / CAR INVINCIBLE | Player health stays full / the player car takes no damage. |
@@ -35,6 +35,7 @@ The patch has one section, **Menu by E75 - all options**; every option lives in 
 | BUTTONS | Modern controls (car: RT gas, LT brake/reverse, RB handbrake, Y or B get out; on foot: LT lock-on, LB free aim, RT fire). |
 | TARGET SWITCH | While locked on (LT), flick the right stick left/right to jump to the next target. |
 | TEXTURE LOAD | Sharper building textures when the camera looks away from the original direction. |
+| UNLOCK EXTRAS | ON (default) = the game's own main menu EXTRA FEATURES opens without a save game, with FREE ROAMING and CREDITS. OFF = the original locked state. |
 
 Starts with: orbit camera, wall collision, modern buttons, target switch, sharp textures and unique traffic on; cheats off.
 
