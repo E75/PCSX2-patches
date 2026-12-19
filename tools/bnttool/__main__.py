@@ -1,5 +1,10 @@
 """bnttool - The Getaway (SCUS-97133) and Black Monday (SCES-52758) car .bnt <-> glTF + PNG.
 
+What it is for: the PCSX2 menu can spawn unused/beta cars that the game never finished. `doors` patches a COPY of
+your own, officially bought Getaway disc image so ten of them get door handles and can be entered and driven.
+Optional: the menu patch works without it, but those ten cars then cannot be entered. Nothing from the game
+is shipped; the tool only edits the image you give it. Python 3.10+, standard library only.
+
   python tools/bnttool                (no arguments: open the window)
   python tools/bnttool extract <PACK_EE.PAK|iso> "cars\\aston.bnt" -o DIR [--iso]
   python tools/bnttool export  aston.bnt -o DIR [--pack PACK_EE.PAK]
