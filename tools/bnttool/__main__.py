@@ -31,6 +31,17 @@ from bnt import GAMES
 LIMIT_HELP = "max file size (default: the game's car slot, none for bm)"
 
 
+def door_summary(lines: list[str], image: Path) -> list[str]:
+    """Final status of `doors`: DONE (exit 0) or FAILED (exit 1), so the player knows if it worked."""
+    patched = sum('installed in' in line for line in lines)
+    fine = sum('already has door handles' in line for line in lines)
+    failed = [line for line in lines if ': skipped (' in line and 'already has door handles' not in line]
+    if failed or patched + fine == 0:
+        sys.exit('\n'.join(lines + ['FAILED: not every car could be patched (see the lines above).']))
+    return [f'DONE: {patched} cars patched, {fine} already fine. Image: {image}',
+            'Next: cold boot this image in PCSX2 (not from an old savestate).']
+
+
 def main() -> None:
     if len(sys.argv) == 1:
         import ui  # tkinter loads only for the window
@@ -99,17 +110,21 @@ def main() -> None:
         elif a.cmd == 'handles':
             lines = convert.add_door_handles(a.bnt, a.out, a.game)
         elif a.cmd == 'doors':
+            print(f'Reading {a.game} and adding door handles to the unused/beta cars (this can take a minute)...', flush=True)
             lines = project.add_door_handles(project.open_game(a.game), a.out, a.in_place)
+            lines += door_summary(lines, a.game if a.in_place else a.out)
         elif a.cmd == 'restore':
+            print(f'Restoring the original cars in {a.game}...', flush=True)
             lines = project.restore(project.open_game(a.game))
+            lines.append('DONE: the original cars are back.')
         elif a.cmd == 'verify':
             lines = convert.verify(a.bnt, a.base, a.limit, a.game)
         elif a.cmd == 'shots':
             lines = blender.shots(a.target, a.blender, a.pose)
         else:
             lines = [convert.inject(a.target, a.name, a.data, a.iso)]
-    except (ValueError, FileNotFoundError) as e:
-        sys.exit(f'error: {e}')
+    except (ValueError, FileNotFoundError, OSError) as e:
+        sys.exit(f'FAILED: {e}')
     print('\n'.join(lines))
 
 

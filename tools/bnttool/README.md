@@ -29,6 +29,7 @@ Or patch the image itself. An undo copy is kept in `Documents\bnttool\<image nam
     python bnttool restore "The Getaway.iso"      (puts the original bytes back)
 
 Running `doors` a second time is safe. It always starts again from the original cars.
+The tool prints what it is doing and ends with `DONE: ... cars patched` (exit code 0) or `FAILED: <reason>` (exit code 1). Only trust the image after `DONE`.
 
 ## After patching
 - **Cold boot** the patched image in PCSX2 (Boot ISO). A savestate holds the game's file table from before the
