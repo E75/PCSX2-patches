@@ -38,4 +38,39 @@ The patch has one section, **Menu by E75 - all options**; every option lives in 
 
 Starts with: orbit camera, wall collision, modern buttons, target switch, sharp textures and unique traffic on; cheats off.
 
+## Controls (BUTTONS row)
+
+The menu row **BUTTONS** has three settings: **DEFAULT** (original layout), **MODERN** (starts selected) and **CUSTOM** (your own layout).
+
+Modern layout:
+
+- **Car:** RT = accelerate, LT = brake (and reverse when standing still), RB = handbrake (the game's own R1), Y or B = get out, L3 = horn.
+- **On foot:** LT = lock-on (assisted aim), LB = free aim, RT = fire, B = reload, X = draw / holster weapon, Y = get in a car, A = the game's own action / roll / cover.
+- With **BUTTONS = DEFAULT** you get the original PlayStation layout back.
+
+### Make your own layout
+
+1. Open `SCUS-97133_*.pnach` in a text editor and find the 12 lines from `patch=1,EE,000F7CC8,word,...` to `patch=1,EE,000F7CF4,word,...`. They are the CUSTOM layout.
+2. Each line is one entry: the value is four hex bytes `EE CC DD SS`.
+   - `EE` = `01` entry on, `00` off.
+   - `CC` = context: `00` always, `01` only in a car, `02` only on foot.
+   - `DD` = the game's own button for the action (leave as it is).
+   - `SS` = **your** controller button (code below).
+   - Example: `01010E09` = in a car, RT (`09`) presses the game's gas (`0E`). Change the last byte to use another button; set the first byte to `01` to switch an entry on (`00` = off).
+   - Unused slots are `00000000`; fill one with `EE CC DD SS` to add your own mapping.
+3. Save, restart the game **without a savestate**, open the menu (R1 + D-pad up) and set **BUTTONS** to **CUSTOM**.
+
+The game's own buttons (the `DD` byte): car: gas Cross `0E`, brake / reverse Circle `0D`, handbrake R1 `0B`; on foot: lock-on R1 `0B`, free aim R2 `09`, fire Square `0F` (the game fires with R1 + Square), enter / exit car Circle `0D`, reload L2 `08`.
+
+Controller codes (two hex digits, Xbox / PlayStation):
+
+| Code | Button | Code | Button | Code | Button |
+|---|---|---|---|---|---|
+| 00 | Back / Select | 06 | D-pad down | 0C | Y / Triangle |
+| 01 | L3 (left stick click) | 07 | D-pad left | 0D | B / Circle |
+| 02 | R3 (right stick click) | 08 | LT / L2 | 0E | A / Cross |
+| 03 | Start | 09 | RT / R2 | 0F | X / Square |
+| 04 | D-pad up | 0A | LB / L1 | | |
+| 05 | D-pad right | 0B | RB / R1 | | |
+
 Patch by **E75** - reuse is welcome, credit E75 by name.

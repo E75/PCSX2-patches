@@ -4384,3 +4384,7 @@ patch=1,EE,000F0DF0,word,01020D0B // ARREST / GRAPPLE / DRAG / CREEP on foot: RB
 patch=1,EE,000F0DF4,word,01020A04 // CS GAS on foot: DPad Up (04) -> game L1 0A  <- change the last byte
 patch=1,EE,000F0DF8,word,00000000 // unused slot (off)
 patch=1,EE,000F0DFC,word,00000000 // unused slot (off)
+patch=1,EE,000F0E00,word,00000000 // unused slot (off)
+patch=1,EE,000F0E04,word,00000000 // unused slot (off)
+patch=1,EE,000F0E08,word,00000000 // unused slot (off)
+patch=1,EE,000F0E0C,word,00000000 // unused slot (off)
