@@ -1,6 +1,6 @@
 # The Getaway (NTSC-U) - SCUS-97133 / CRC E21404E2
 
-<!-- screenshot: add screenshot.png to this folder and show it here with ![The Getaway with the patch](screenshot.png) -->
+![The Getaway with the Menu by E75 open](screenshot.png)
 
 File: [`SCUS-97133_E21404E2.pnach`](SCUS-97133_E21404E2.pnach). Install: see the [main README](../README.md). Requires your own, officially bought disc image.
 
