@@ -4,6 +4,14 @@
 
 File: [`SCUS-97133_E21404E2.pnach`](SCUS-97133_E21404E2.pnach). Install: see the [main README](../README.md). Requires your own, officially bought disc image.
 
+## Step 0: make every spawned car enterable (run this first)
+
+Ten car bodies the menu can spawn (BENTLEY, CORTINA, GOLF, GOLFMOD, GRANADA, LTRANSIT, MERC280, PARKLAG, VOYAGER, VR4) are unused or beta cars without door handles: you can see them but not get in. The tool [`tools/bnttool`](../tools/bnttool/) fixes this in a **copy of your own disc image** (Python 3.10+, no packages):
+
+    python tools/bnttool doors "The Getaway.iso" -o "Getaway_doors.iso"
+
+Then use `Getaway_doors.iso` in PCSX2 and **cold boot** it (an old savestate holds the old file table; make a new savestate afterwards). Your original image is not changed. Full instructions: [tools/bnttool/README.md](../tools/bnttool/README.md). Without this step the menu still works, but those ten cars cannot be entered.
+
 ## The menu
 
 The patch has one section, **Menu by E75 - all options**; every option lives in it. Enable it in PCSX2 (`Properties > Patches`). In game press **R1 + D-pad up** to open or close the menu (Circle also closes). D-pad up/down = row, left/right or Cross = change. The game is paused while the menu is open. Choices last until the game restarts (savestates keep them).

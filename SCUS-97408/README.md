@@ -29,4 +29,8 @@ The patch has one section, **Menu by E75 - all options**; every option lives in 
 
 Starts with: orbit camera, wall collision, sharp textures, modern buttons and GET A CAR on; other cheats off.
 
+## Known issue
+
+Some unused or beta car bodies the menu can spawn carry a small "WRONG CAR" sign texture at the rear. It is only cosmetic. (No disc patching tool is needed for this game.)
+
 Patch by **E75** - reuse is welcome, credit E75 by name.

@@ -13,13 +13,20 @@ Made as a **hobby and for educational purposes only**.
 
 Each game folder has the `.pnach` file and a README with a screenshot and a description of every option and menu row.
 
+## Tools
+
+| Tool | For | What it does |
+|---|---|---|
+| [bnttool](tools/bnttool/) | The Getaway (SCUS-97133) | **Run this first.** Adds door handles to the ten unused/beta cars in a copy of your own disc image, so the cars you spawn with the menu can be entered and driven. |
+
 ## How to use
 
 1. Buy the game and dump **your own disc** to an image. Use the exact serial/CRC from the table above (the CRC is shown in PCSX2's log and game properties).
-2. Download the `.pnach` of your game from this repo.
-3. Copy it to the `patches` folder of PCSX2 (portable install: `PCSX2\patches`; otherwise open it via PCSX2 `Settings > Folders` or `Tools > Open Data Directory`, folder `patches`). Keep the file name as is.
-4. In PCSX2: `Settings > Emulation > Enable Cheats` (patches), then right-click the game > `Properties > Patches` and switch on the sections you want.
-5. For widescreen also set `Settings > Graphics > Aspect Ratio` to 16:9 (or 21:9 for ultrawide).
+2. The Getaway only: run [bnttool](tools/bnttool/) on your image first (see [SCUS-97133](SCUS-97133/README.md)).
+3. Download the `.pnach` of your game from this repo.
+4. Copy it to the `patches` folder of PCSX2 (portable install: `PCSX2\patches`; otherwise open it via PCSX2 `Settings > Folders` or `Tools > Open Data Directory`, folder `patches`). Keep the file name as is.
+5. In PCSX2: `Settings > Emulation > Enable Cheats` (patches), then right-click the game > `Properties > Patches` and switch on the sections you want.
+6. For widescreen also set `Settings > Graphics > Aspect Ratio` to 16:9 (or 21:9 for ultrawide).
 
 Each patch has a single section, **Menu by E75**, that bundles every option in an in-game menu (open it with R1 + D-pad up). Enable that one section; the README of the game lists every menu row.
 
