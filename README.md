@@ -21,7 +21,7 @@ Each game folder has the `.pnach` file and a README with a screenshot and a desc
 4. In PCSX2: `Settings > Emulation > Enable Cheats` (patches), then right-click the game > `Properties > Patches` and switch on the sections you want.
 5. For widescreen also set `Settings > Graphics > Aspect Ratio` to 16:9 (or 21:9 for ultrawide).
 
-Most games here have one **menu section** that bundles every option in an in-game menu. Enable it *instead of* the other sections of that game; the README of the game explains this.
+Each patch has a single section, **Menu by E75**, that bundles every option in an in-game menu (open it with R1 + D-pad up). Enable that one section; the README of the game lists every menu row.
 
 ## Legal
 

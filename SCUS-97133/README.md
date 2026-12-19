@@ -4,9 +4,9 @@
 
 File: [`SCUS-97133_E21404E2.pnach`](SCUS-97133_E21404E2.pnach). Install: see the [main README](../README.md). Requires your own, officially bought disc image.
 
-## Easiest: the menu
+## The menu
 
-Enable the section **Menu by E75 - all options**. In game press **R1 + D-pad up** to open or close the menu (Circle also closes). D-pad up/down = row, left/right or Cross = change. The game is paused while the menu is open. Enable the menu *instead of* the other sections (they would overwrite the menu's values); only *Cars\Restored cars in the level car list* may stay on. Choices last until the game restarts (savestates keep them).
+The patch has one section, **Menu by E75 - all options**; every option lives in it. Enable it in PCSX2 (`Properties > Patches`). In game press **R1 + D-pad up** to open or close the menu (Circle also closes). D-pad up/down = row, left/right or Cross = change. The game is paused while the menu is open. Choices last until the game restarts (savestates keep them).
 
 | Menu row | What it does |
 |---|---|
@@ -29,9 +29,5 @@ Enable the section **Menu by E75 - all options**. In game press **R1 + D-pad up*
 | TEXTURE LOAD | Sharper building textures when the camera looks away from the original direction. |
 
 Starts with: orbit camera, wall collision, modern buttons, target switch, sharp textures and unique traffic on; cheats off.
-
-## Separate sections (alternative to the menu)
-
-Camera\360 orbit, Camera\Wall collision, Controls\Modern controls, Controls\Custom button remap (template for your own mapping), Controls\Target switch, Controls\Invert Y camera, Display\Widescreen 16:9, Display\Ultrawide 21:9, Display\Sharp textures, Cheats\God mode, Cheats\No-clip fly, Cars\Restored definitions / Restored cars in the level car list / all 7 preset (four cars from the May 2002 prototype: ASTON, BMW3, CORTINA, GRANADA), Traffic\Unique cars in traffic, Fixes\Never freeze on a changed disc image.
 
 Patch by **E75** - reuse is welcome, credit E75 by name.
